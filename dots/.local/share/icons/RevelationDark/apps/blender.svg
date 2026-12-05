@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="blender-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#222120" />
+      <stop offset="50%" stop-color="#171615" />
+      <stop offset="100%" stop-color="#0E0D0C" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4D4B49" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#2E2D2B" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#3D3B39" stop-opacity="0.65" />
+    </linearGradient>
+
+    
+    <linearGradient id="blender-orange" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#FFA61A" />
+      <stop offset="55%" stop-color="#F28500" />
+      <stop offset="100%" stop-color="#D96800" />
+    </linearGradient>
+
+    
+    <linearGradient id="inner-white" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#EAE8E3" />
+    </linearGradient>
+
+    
+    <linearGradient id="center-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#235789" />
+      <stop offset="55%" stop-color="#3770A6" />
+      <stop offset="100%" stop-color="#588CBE" />
+    </linearGradient>
+
+    
+    <filter id="blender-shadow" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+
+    
+    <filter id="core-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.28" />
+    </filter>
+  </defs>
+
+  
+  <path d="M 256,51 
+           C 386,51 461,51 461,256 
+           C 461,461 386,461 256,461 
+           C 126,461 51,461 51,256 
+           C 51,51 126,51 256,51 Z" fill="url(#blender-bg)" />
+
+  
+  <path d="M 256,52.2 
+           C 384.8,52.2 459.8,52.2 459.8,256 
+           C 459.8,459.8 384.8,459.8 256,459.8 
+           C 127.2,459.8 52.2,459.8 52.2,256 
+           C 52.2,52.2 127.2,52.2 256,52.2 Z" fill="none" stroke="url(#squircle-rim)" stroke-width="2.4" />
+
+  
+  <g filter="url(#blender-shadow)">
+    
+    <path d="M 266.5,126.2
+             C 260.1,121.3 250.8,122.4 245.7,128.7
+             C 240.6,135.0 241.7,144.2 248.1,149.2
+             L 285.4,178.4
+             L 153.2,178.4
+             C 144.9,178.4 138.2,185.0 138.2,193.2
+             C 138.2,201.4 144.9,208.0 153.2,208.0
+             L 223.8,208.0
+             L 106.4,299.8
+             C 99.9,304.9 98.8,314.2 104.0,320.6
+             C 109.1,327.0 118.6,328.0 125.1,322.9
+             L 188.6,273.3
+             C 188.2,276.6 188.0,280.0 188.0,283.5
+             C 188.0,342.3 236.5,390.0 296.4,390.0
+             C 356.3,390.0 404.8,342.3 404.8,283.5
+             C 404.8,248.2 387.3,216.9 360.3,197.6
+             L 266.5,126.2 Z" fill="url(#blender-orange)" />
+
+    
+    <circle cx="296.4" cy="283.5" r="76.5" fill="url(#inner-white)" />
+
+    
+    <circle cx="296.4" cy="283.5" r="42" fill="url(#center-blue)" filter="url(#core-shadow)" />
+  </g>
+</svg>

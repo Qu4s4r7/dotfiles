@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="dark-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#282829" />
+      <stop offset="50%" stop-color="#202021" />
+      <stop offset="100%" stop-color="#19191A" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-border" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#58585B" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#38383A" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#4A4A4D" stop-opacity="0.7" />
+    </linearGradient>
+
+    
+    <linearGradient id="ring-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F6F5F0" />
+      <stop offset="50%" stop-color="#E5E4DD" />
+      <stop offset="100%" stop-color="#CFCFC6" />
+    </linearGradient>
+
+    
+    <filter id="rings-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  
+  <path d="M 256,51 
+           C 386,51 461,51 461,256 
+           C 461,461 386,461 256,461 
+           C 126,461 51,461 51,256 
+           C 51,51 126,51 256,51 Z" fill="url(#dark-bg)" />
+
+  
+  <path d="M 256,52.2 
+           C 384.8,52.2 459.8,52.2 459.8,256 
+           C 459.8,459.8 384.8,459.8 256,459.8 
+           C 127.2,459.8 52.2,459.8 52.2,256 
+           C 52.2,52.2 127.2,52.2 256,52.2 Z" fill="none" stroke="url(#squircle-border)" stroke-width="2.4" />
+
+  
+  <g fill="none" stroke="url(#ring-gradient)" filter="url(#rings-shadow)">
+    
+    <circle cx="256" cy="256" r="144" stroke-width="26" />
+    
+    
+    <circle cx="256" cy="256" r="97" stroke-width="21" />
+    
+    
+    <circle cx="256" cy="256" r="54" stroke-width="16" />
+  </g>
+</svg>

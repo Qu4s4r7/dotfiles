@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <clipPath id="squircle-clip">
+      <path d="M 256,51 
+               C 386,51 461,51 461,256 
+               C 461,461 386,461 256,461 
+               C 126,461 51,461 51,256 
+               C 51,51 126,51 256,51 Z" />
+    </clipPath>
+
+    
+    <linearGradient id="base-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#242426" />
+      <stop offset="50%" stop-color="#1B1B1D" />
+      <stop offset="100%" stop-color="#111112" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4E4E52" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#2E2E31" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#3C3C41" stop-opacity="0.6" />
+    </linearGradient>
+
+    
+    <linearGradient id="cavity-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161618" />
+      <stop offset="50%" stop-color="#0F0F10" />
+      <stop offset="100%" stop-color="#09090A" />
+    </linearGradient>
+
+    
+    <linearGradient id="front-cylindrical" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.04" />
+      <stop offset="15%" stop-color="#000000" stop-opacity="0.08" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.02" />
+      <stop offset="85%" stop-color="#000000" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04" />
+    </linearGradient>
+
+    
+    <radialGradient id="logo-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38383C" stop-opacity="0.35" />
+      <stop offset="75%" stop-color="#2A2A2D" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#1B1B1D" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#squircle-clip)">
+    
+    <rect x="51" y="51" width="410" height="220" fill="url(#cavity-bg)" />
+
+    
+    <path d="M 51,145 
+             C 76,102 140,94 256,94 
+             C 372,94 436,102 461,145 
+             L 461,210 
+             L 51,210 Z" fill="#141416" />
+
+    <path d="M 65,185 
+             C 92,150 152,144 256,144 
+             C 360,144 420,150 447,185 
+             L 447,230 
+             L 65,230 Z" fill="#0B0B0C" />
+
+    
+    <path d="M 51,136 
+             C 55,196 122,202 256,202 
+             C 390,202 457,196 461,136 
+             L 461,461 
+             L 51,461 Z" fill="url(#base-dark)" />
+
+    
+    <path d="M 51,136 
+             C 55,196 122,202 256,202 
+             C 390,202 457,196 461,136 
+             L 461,461 
+             L 51,461 Z" fill="url(#front-cylindrical)" />
+
+    
+    <path d="M 51,136 
+             C 55,196 122,202 256,202 
+             C 390,202 457,196 461,136" fill="none" stroke="#4E4E52" stroke-opacity="0.75" stroke-width="2.6" stroke-linecap="round" />
+
+    
+    <path d="M 51,139 
+             C 55,199 122,205 256,205 
+             C 390,205 457,199 461,139" fill="none" stroke="#0A0A0B" stroke-opacity="0.65" stroke-width="2.2" />
+
+    
+    <g transform="translate(256, 330) scale(1.06)">
+      
+      <circle cx="0" cy="0" r="96" fill="url(#logo-halo)" />
+
+      
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#0C0C0D" stroke-width="6.5" />
+
+      
+      <g id="bio-lobe" fill="#0C0C0D">
+        <path d="M 0,-74 
+                 C -26,-74 -46,-54 -46,-28 
+                 C -46,-17 -41,-7 -34,0 
+                 C -36,-7 -36,-15 -32,-22 
+                 C -25,-34 -13,-40 0,-40 
+                 C 13,-40 25,-34 32,-22 
+                 C 36,-15 36,-7 34,0 
+                 C 41,-7 46,-17 46,-28 
+                 C 46,-54 26,-74 0,-74 Z" />
+      </g>
+      <use href="#bio-lobe" transform="rotate(120)" />
+      <use href="#bio-lobe" transform="rotate(240)" />
+
+      
+      <circle cx="0" cy="0" r="8" fill="#18181A" />
+    </g>
+  </g>
+
+  
+  <path d="M 256,52 
+           C 385,52 460,52 460,256 
+           C 460,460 385,460 256,460 
+           C 127,460 52,460 52,256 
+           C 52,52 127,52 256,52 Z" fill="none" stroke="url(#squircle-rim)" stroke-width="2.2" />
+</svg>

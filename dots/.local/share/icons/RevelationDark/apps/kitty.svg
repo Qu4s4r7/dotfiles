@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22201F" />
+      <stop offset="50%" stop-color="#191716" />
+      <stop offset="100%" stop-color="#11100F" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A4542" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#2E2A28" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#3B3633" stop-opacity="0.65" />
+    </linearGradient>
+
+    
+    <linearGradient id="cat-fur" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#915225" />
+      <stop offset="65%" stop-color="#7F461E" />
+      <stop offset="100%" stop-color="#693817" />
+    </linearGradient>
+
+    
+    <filter id="paw-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  
+  <path d="M 256,51 
+           C 386,51 461,51 461,256 
+           C 461,461 386,461 256,461 
+           C 126,461 51,461 51,256 
+           C 51,51 126,51 256,51 Z" fill="url(#bg-grad)" />
+
+  
+  <path d="M 256,52.2 
+           C 384.8,52.2 459.8,52.2 459.8,256 
+           C 459.8,459.8 384.8,459.8 256,459.8 
+           C 127.2,459.8 52.2,459.8 52.2,256 
+           C 52.2,52.2 127.2,52.2 256,52.2 Z" fill="none" stroke="url(#squircle-rim)" stroke-width="2.4" />
+
+  
+  <path d="M 134,96 
+           C 145,88 186,102 214,117 
+           C 228,111 242,108 256,108 
+           C 270,108 284,111 298,117 
+           C 326,102 367,88 378,96 
+           C 387,104 377,138 366,162 
+           C 382,182 384,212 364,236 
+           L 148,236 
+           C 128,212 130,182 146,162 
+           C 135,138 125,104 134,96 Z" fill="url(#cat-fur)" stroke="#5A2F12" stroke-width="2" stroke-linejoin="round" />
+
+  
+  <g fill="none" stroke="#181615" stroke-width="3.2" stroke-linecap="round">
+    <path d="M 162,196 Q 122,180 78,183" />
+    <path d="M 160,205 Q 110,190 62,202" />
+    <path d="M 160,214 Q 106,204 66,221" />
+    <path d="M 163,223 Q 114,220 80,238" />
+  </g>
+
+  
+  <g fill="none" stroke="#181615" stroke-width="3.2" stroke-linecap="round">
+    <path d="M 350,196 Q 390,180 434,183" />
+    <path d="M 352,205 Q 402,190 450,202" />
+    <path d="M 352,214 Q 406,204 446,221" />
+    <path d="M 349,223 Q 398,220 432,238" />
+  </g>
+
+  
+  <circle cx="204" cy="180" r="28" fill="#EBEBEB" />
+  <circle cx="308" cy="180" r="28" fill="#EBEBEB" />
+
+  
+  <ellipse cx="204" cy="180" rx="5.5" ry="13" fill="#B5D418" />
+  <ellipse cx="308" cy="180" rx="5.5" ry="13" fill="#B5D418" />
+
+  
+  <path d="M 242,220 C 242,210 270,210 270,220 Z" fill="#EBEBEB" />
+
+  
+  <rect x="150" y="220" width="212" height="200" rx="16" ry="16" fill="#0A0908" stroke="#221F1E" stroke-width="2.5" />
+
+  
+  <g stroke="#D6D2CB" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M 184,264 L 230,296 L 184,328" stroke-width="15" />
+    <line x1="256" y1="324" x2="326" y2="324" stroke-width="15" />
+  </g>
+
+  
+  <g filter="url(#paw-shadow)">
+    
+    <path d="M 122,197 
+             C 108,197 95,208 93,221 
+             C 91,234 96,245 106,250 
+             C 114,254 123,254 131,259 
+             C 142,265 154,262 162,252 
+             C 176,252 190,242 189,227 
+             C 188,214 176,205 162,205 
+             C 155,193 134,190 122,197 Z" fill="#4A3B37" stroke="#2B211E" stroke-width="1.5" />
+
+    
+    <path d="M 390,197 
+             C 404,197 417,208 419,221 
+             C 421,234 416,245 406,250 
+             C 398,254 389,254 381,259 
+             C 370,265 358,262 350,252 
+             C 336,252 322,242 323,227 
+             C 324,214 336,205 350,205 
+             C 357,193 378,190 390,197 Z" fill="#4A3B37" stroke="#2B211E" stroke-width="1.5" />
+  </g>
+</svg>

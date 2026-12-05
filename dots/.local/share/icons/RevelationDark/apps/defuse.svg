@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="base-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#242426" />
+      <stop offset="50%" stop-color="#1B1B1D" />
+      <stop offset="100%" stop-color="#111112" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4E4E52" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#2E2E31" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#3C3C41" stop-opacity="0.6" />
+    </linearGradient>
+
+    
+    <linearGradient id="polaroid-frame" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="82%" stop-color="#F2F3F5" />
+      <stop offset="100%" stop-color="#D8DCE3" />
+    </linearGradient>
+
+    
+    <linearGradient id="polaroid-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#AEB4BE" />
+      <stop offset="50%" stop-color="#D0D5DD" />
+      <stop offset="100%" stop-color="#9EA4B0" />
+    </linearGradient>
+
+    
+    <linearGradient id="sky-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6AA6E8" />
+      <stop offset="100%" stop-color="#9AC5F4" />
+    </linearGradient>
+
+    
+    <linearGradient id="hill-green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#58D678" />
+      <stop offset="100%" stop-color="#86E89C" />
+    </linearGradient>
+
+    
+    <linearGradient id="monster-orange" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFC168" />
+      <stop offset="50%" stop-color="#FFA640" />
+      <stop offset="100%" stop-color="#F28522" />
+    </linearGradient>
+
+    
+    <pattern id="alpha-checker" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="22" height="22" fill="#F4F5F7" />
+      <rect x="0" y="0" width="11" height="11" fill="#C4C8D0" />
+      <rect x="11" y="11" width="11" height="11" fill="#C4C8D0" />
+    </pattern>
+
+    
+    <clipPath id="photo-window-clip">
+      <rect x="150" y="114" width="212" height="224" rx="16" ry="16" />
+    </clipPath>
+
+    
+    <filter id="card-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  
+  <path d="M 256,51 
+           C 386,51 461,51 461,256 
+           C 461,461 386,461 256,461 
+           C 126,461 51,461 51,256 
+           C 51,51 126,51 256,51 Z" fill="url(#base-dark)" />
+
+  
+  <path d="M 256,52 
+           C 385,52 460,52 460,256 
+           C 460,460 385,460 256,460 
+           C 127,460 52,460 52,256 
+           C 52,52 127,52 256,52 Z" fill="none" stroke="url(#squircle-rim)" stroke-width="2.2" />
+
+  
+  <g filter="url(#card-shadow)">
+    
+    <rect x="136" y="108" width="240" height="300" rx="24" ry="24" fill="url(#polaroid-edge)" />
+    
+    <rect x="136" y="100" width="240" height="296" rx="24" ry="24" fill="url(#polaroid-frame)" />
+
+    
+    <g clip-path="url(#photo-window-clip)">
+      
+      <rect x="150" y="114" width="106" height="224" fill="url(#sky-blue)" />
+
+      
+      <rect x="256" y="114" width="106" height="224" fill="url(#alpha-checker)" />
+
+      
+      <g>
+        <path d="M 154,142 C 164,142 166,134 166,130 C 166,118 184,114 194,122 C 204,120 214,128 212,136 C 220,138 220,144 212,145 L 160,145 Z" fill="#E3E7ED" />
+        <path d="M 158,139 C 166,139 168,132 168,128 C 168,118 184,115 193,122 C 202,120 210,127 209,134 C 216,136 216,141 209,142 L 162,142 Z" fill="#FFFFFF" />
+
+        <path d="M 172,166 C 186,166 196,162 204,158 C 206,146 226,142 238,152 C 246,148 256,154 256,162 L 256,174 C 242,174 234,170 226,168 C 212,172 190,170 172,166 Z" fill="#E3E7ED" />
+        <path d="M 176,163 C 188,163 198,159 205,156 C 207,146 225,143 236,152 C 244,148 254,154 256,160 L 256,169 C 244,169 235,165 227,164 C 214,167 192,166 176,163 Z" fill="#FFFFFF" />
+      </g>
+
+      
+      <path d="M 150,264 C 174,250 198,244 220,248 L 220,338 L 150,338 Z" fill="url(#hill-green)" />
+      <path d="M 150,286 C 172,282 192,286 210,294 L 210,338 L 150,338 Z" fill="#8FF0A4" opacity="0.65" />
+
+      
+      <g>
+        
+        <line x1="214" y1="196" x2="203" y2="181" stroke="#C96D24" stroke-width="3" stroke-linecap="round" />
+        <circle cx="202" cy="180" r="5.5" fill="#593E28" />
+
+        <line x1="298" y1="196" x2="311" y2="182" stroke="#C96D24" stroke-width="3" stroke-linecap="round" />
+        <circle cx="312" cy="181" r="5.5" fill="#593E28" />
+
+        
+        <path d="M 205,246 L 180,292 C 176,300 182,308 191,306 C 198,305 203,300 207,292 L 212,276 Z" fill="url(#monster-orange)" />
+        <path d="M 307,246 L 332,292 C 336,300 330,308 321,306 C 314,305 309,300 305,292 L 300,276 Z" fill="url(#monster-orange)" />
+
+        
+        <path d="M 204,338 L 204,244 C 204,206 226,188 256,188 C 286,188 308,206 308,244 L 308,338 Z" fill="url(#monster-orange)" />
+
+        
+        <circle cx="236" cy="230" r="19" fill="#FFFFFF" />
+        <circle cx="236" cy="230" r="6" fill="#4D331F" />
+
+        
+        <circle cx="284" cy="233" r="13" fill="#FFFFFF" />
+        <circle cx="284" cy="233" r="4.8" fill="#4D331F" />
+
+        
+        <path d="M 236,260 L 282,260 C 282,282 271,290 259,290 C 247,290 236,282 236,260 Z" fill="#1C1412" />
+        
+        <path d="M 244,283 C 251,278 267,278 274,283 C 269,289 249,289 244,283 Z" fill="#EB5757" />
+        
+        <polygon points="241,260 249,260 245,274" fill="#FFFFFF" />
+        <rect x="250" y="260" width="8" height="5" rx="1" fill="#FFFFFF" />
+        <rect x="260" y="260" width="8" height="5" rx="1" fill="#FFFFFF" />
+        <polygon points="269,260 277,260 273,274" fill="#FFFFFF" />
+      </g>
+    </g>
+  </g>
+</svg>

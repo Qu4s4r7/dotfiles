@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="base-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#242426" />
+      <stop offset="50%" stop-color="#1B1B1D" />
+      <stop offset="100%" stop-color="#111112" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4E4E52" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#2E2E31" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#3C3C41" stop-opacity="0.6" />
+    </linearGradient>
+
+    
+    <linearGradient id="obs-right" x1="25%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#7B42F6" />
+      <stop offset="55%" stop-color="#966BF8" />
+      <stop offset="100%" stop-color="#B99EFA" />
+    </linearGradient>
+
+    
+    <linearGradient id="obs-top" x1="35%" y1="0%" x2="65%" y2="100%">
+      <stop offset="0%" stop-color="#A688FA" />
+      <stop offset="50%" stop-color="#C6B6FC" />
+      <stop offset="100%" stop-color="#E6DFFE" />
+    </linearGradient>
+
+    
+    <linearGradient id="obs-bottom" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#481D92" />
+      <stop offset="55%" stop-color="#5B24B5" />
+      <stop offset="100%" stop-color="#7D48EB" />
+    </linearGradient>
+
+    
+    <linearGradient id="obs-left" x1="15%" y1="10%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#5922B2" />
+      <stop offset="65%" stop-color="#6F34D6" />
+      <stop offset="100%" stop-color="#A88BFA" />
+    </linearGradient>
+
+    
+    <clipPath id="obsidian-clip">
+      <path d="M 244,92
+               C 254,84 268,85 277,95
+               L 335,160
+               C 340,166 343,173 343,181
+               L 345,222
+               C 346,232 349,242 355,251
+               L 379,286
+               C 384,293 384,303 379,310
+               L 341,372
+               C 337,379 335,386 334,394
+               C 332,408 318,416 304,412
+               L 196,386
+               C 190,384 184,381 180,376
+               L 124,316
+               C 117,308 116,296 121,286
+               L 158,214
+               L 166,162
+               C 167,155 171,149 176,144
+               Z" />
+    </clipPath>
+
+    
+    <filter id="obsidian-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  
+  <path d="M 256,51 
+           C 386,51 461,51 461,256 
+           C 461,461 386,461 256,461 
+           C 126,461 51,461 51,256 
+           C 51,51 126,51 256,51 Z" fill="url(#base-dark)" />
+
+  
+  <path d="M 256,52 
+           C 385,52 460,52 460,256 
+           C 460,460 385,460 256,460 
+           C 127,460 52,460 52,256 
+           C 52,52 127,52 256,52 Z" fill="none" stroke="url(#squircle-rim)" stroke-width="2.2" />
+
+  
+  <g filter="url(#obsidian-shadow)">
+    <g clip-path="url(#obsidian-clip)">
+      
+      <rect x="110" y="80" width="290" height="350" fill="url(#obs-right)" />
+
+      
+      <path d="M 277,95
+               C 289,130 247,168 247,216
+               C 247,246 255,266 263,282
+               L 263,310
+               L 211,310
+               L 158,214
+               L 166,140
+               L 254,78
+               Z" fill="url(#obs-top)" />
+
+      
+      <path d="M 211,286
+               C 230,280 248,279 263,282
+               C 302,290 334,316 348,358
+               L 326,416
+               L 191,385
+               Z" fill="url(#obs-bottom)" />
+
+      
+      <path d="M 158,214
+               C 186,232 203,256 211,286
+               C 218,320 207,355 191,385
+               L 112,306
+               Z" fill="url(#obs-left)" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="finder-dark-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E1F21" />
+      <stop offset="50%" stop-color="#151618" />
+      <stop offset="100%" stop-color="#0D0E10" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A4D52" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#2B2D30" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#3A3C40" stop-opacity="0.65" />
+    </linearGradient>
+
+    
+    <linearGradient id="finder-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22B8FF" />
+      <stop offset="45%" stop-color="#0A99F5" />
+      <stop offset="100%" stop-color="#0073D6" />
+    </linearGradient>
+
+    
+    <linearGradient id="finder-cyan-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#28BCFF" />
+      <stop offset="100%" stop-color="#0C9DF7" />
+    </linearGradient>
+
+    
+    <filter id="face-shadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="-2" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  
+  <path d="M 256,51 
+           C 386,51 461,51 461,256 
+           C 461,461 386,461 256,461 
+           C 126,461 51,461 51,256 
+           C 51,51 126,51 256,51 Z" fill="url(#finder-dark-bg)" />
+
+  
+  <path d="M 256,52.2 
+           C 384.8,52.2 459.8,52.2 459.8,256 
+           C 459.8,459.8 384.8,459.8 256,459.8 
+           C 127.2,459.8 52.2,459.8 52.2,256 
+           C 52.2,52.2 127.2,52.2 256,52.2 Z" fill="none" stroke="url(#squircle-rim)" stroke-width="2.4" />
+
+  
+  <path d="M 284,80 
+           L 368,80 
+           C 414,80 432,102 432,256 
+           C 432,410 414,432 368,432 
+           L 256,432 
+           L 256,282 
+           L 222,282 
+           C 211,282 206,274 210,263 
+           L 256,102 
+           C 261,86 270,80 284,80 Z" fill="url(#finder-blue)" filter="url(#face-shadow)" />
+
+  
+  
+  <rect x="150" y="168" width="16" height="44" rx="8" ry="8" fill="url(#finder-cyan-accent)" />
+
+  
+  <rect x="330" y="168" width="16" height="44" rx="8" ry="8" fill="#141619" />
+
+  
+  
+  <path d="M 134,322 Q 186,368 256,368" fill="none" stroke="url(#finder-cyan-accent)" stroke-width="15" stroke-linecap="round" />
+
+  
+  <path d="M 256,368 Q 326,368 378,322" fill="none" stroke="#141619" stroke-width="15" stroke-linecap="round" />
+  
+  
+  <rect x="248" y="360.5" width="8" height="15" fill="url(#finder-cyan-accent)" />
+</svg>

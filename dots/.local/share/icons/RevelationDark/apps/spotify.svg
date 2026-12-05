@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="base-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#242426" />
+      <stop offset="50%" stop-color="#1B1B1D" />
+      <stop offset="100%" stop-color="#111112" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4E4E52" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#2E2E31" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#3C3C41" stop-opacity="0.6" />
+    </linearGradient>
+
+    
+    <linearGradient id="spotify-green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#23DF67" />
+      <stop offset="100%" stop-color="#18A84C" />
+    </linearGradient>
+
+    
+    <filter id="logo-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  
+  <path d="M 256,51 
+           C 386,51 461,51 461,256 
+           C 461,461 386,461 256,461 
+           C 126,461 51,461 51,256 
+           C 51,51 126,51 256,51 Z" fill="url(#base-dark)" />
+
+  
+  <path d="M 256,52 
+           C 385,52 460,52 460,256 
+           C 460,460 385,460 256,460 
+           C 127,460 52,460 52,256 
+           C 52,52 127,52 256,52 Z" fill="none" stroke="url(#squircle-rim)" stroke-width="2.2" />
+
+  
+  <g filter="url(#logo-shadow)">
+    
+    <circle cx="256" cy="256" r="144" fill="url(#spotify-green)" />
+
+    
+    <g transform="translate(256, 256) rotate(8)" fill="none" stroke="#141415" stroke-linecap="round">
+      
+      
+      <path d="M -86,-42 A 195,195 0 0,1 86,-42" stroke-width="23" />
+      
+      
+      <path d="M -73,4 A 165,165 0 0,1 73,4" stroke-width="20" />
+      
+      
+      <path d="M -60,47 A 138,138 0 0,1 60,47" stroke-width="17.5" />
+    </g>
+  </g>
+</svg>
