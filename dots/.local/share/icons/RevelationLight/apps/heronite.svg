@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="base-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F7F8FA" />
+      <stop offset="100%" stop-color="#ECEEF2" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#D5D8DE" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#C4C8D0" stop-opacity="0.85" />
+    </linearGradient>
+
+    
+    <linearGradient id="gamepad-black" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2B2C30" />
+      <stop offset="55%" stop-color="#1A1B1E" />
+      <stop offset="100%" stop-color="#101113" />
+    </linearGradient>
+
+    
+    <linearGradient id="btn-light-inv" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E2E6EE" />
+    </linearGradient>
+
+    
+    <linearGradient id="gamepad-red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B5B" />
+      <stop offset="100%" stop-color="#DC352B" />
+    </linearGradient>
+
+    
+    <filter id="heroic-shadow-light" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#base-light)" />
+
+  
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim-light)" stroke-width="2.2" />
+
+  
+  <g filter="url(#heroic-shadow-light)">
+    <path d="M 148,128
+             L 214,128
+             C 223,128 230,135 230,144
+             L 230,214
+             L 282,214
+             L 282,144
+             C 282,135 289,128 298,128
+             L 364,128
+             C 373,128 380,135 380,144
+             L 380,342
+             C 380,347 378,351 375,354
+             L 349,380
+             C 346,383 342,385 337,385
+             L 298,385
+             C 289,385 282,378 282,369
+             L 282,298
+             L 230,298
+             L 230,369
+             C 230,378 223,385 214,385
+             L 175,385
+             C 170,385 166,383 163,380
+             L 137,354
+             C 134,351 132,347 132,342
+             L 132,144
+             C 132,135 139,128 148,128 Z" fill="url(#gamepad-black)" />
+
+    <path d="M 173,150
+             H 189
+             V 166
+             H 205
+             V 182
+             H 189
+             V 198
+             H 173
+             V 182
+             H 157
+             V 166
+             H 173
+             Z" fill="url(#btn-light-inv)" stroke="url(#btn-light-inv)" stroke-width="2" stroke-linejoin="round" />
+
+    <circle cx="331" cy="156" r="8.5" fill="url(#btn-light-inv)" />
+    <circle cx="331" cy="192" r="8.5" fill="url(#btn-light-inv)" />
+    <circle cx="313" cy="174" r="8.5" fill="url(#btn-light-inv)" />
+    <circle cx="349" cy="174" r="8.5" fill="url(#gamepad-red)" />
+  </g>
+</svg>

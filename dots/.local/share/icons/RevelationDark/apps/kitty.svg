@@ -28,18 +28,10 @@
   </defs>
 
   
-  <path d="M 256,51 
-           C 386,51 461,51 461,256 
-           C 461,461 386,461 256,461 
-           C 126,461 51,461 51,256 
-           C 51,51 126,51 256,51 Z" fill="url(#bg-grad)" />
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#bg-grad)" />
 
   
-  <path d="M 256,52.2 
-           C 384.8,52.2 459.8,52.2 459.8,256 
-           C 459.8,459.8 384.8,459.8 256,459.8 
-           C 127.2,459.8 52.2,459.8 52.2,256 
-           C 52.2,52.2 127.2,52.2 256,52.2 Z" fill="none" stroke="url(#squircle-rim)" stroke-width="2.4" />
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim)" stroke-width="2.4" />
 
   
   <path d="M 134,96 
@@ -72,8 +64,6 @@
   
   <circle cx="204" cy="180" r="28" fill="#EBEBEB" />
   <circle cx="308" cy="180" r="28" fill="#EBEBEB" />
-
-  
   <ellipse cx="204" cy="180" rx="5.5" ry="13" fill="#B5D418" />
   <ellipse cx="308" cy="180" rx="5.5" ry="13" fill="#B5D418" />
 
@@ -91,7 +81,6 @@
 
   
   <g filter="url(#paw-shadow)">
-    
     <path d="M 122,197 
              C 108,197 95,208 93,221 
              C 91,234 96,245 106,250 
@@ -101,7 +90,6 @@
              C 188,214 176,205 162,205 
              C 155,193 134,190 122,197 Z" fill="#4A3B37" stroke="#2B211E" stroke-width="1.5" />
 
-    
     <path d="M 390,197 
              C 404,197 417,208 419,221 
              C 421,234 416,245 406,250 

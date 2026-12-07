@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <clipPath id="squircle-clip-light">
+      <rect x="51" y="51" width="410" height="410" rx="93" ry="93" />
+    </clipPath>
+
+    
+    <linearGradient id="base-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F7F8FA" />
+      <stop offset="100%" stop-color="#ECEEF2" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#D5D8DE" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#C4C8D0" stop-opacity="0.85" />
+    </linearGradient>
+
+    
+    <linearGradient id="cavity-bg-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CFD5DF" />
+      <stop offset="55%" stop-color="#DCE1EA" />
+      <stop offset="100%" stop-color="#E6EAF1" />
+    </linearGradient>
+
+    
+    <linearGradient id="front-cylindrical-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.04" />
+      <stop offset="15%" stop-color="#0F172A" stop-opacity="0.07" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.25" />
+      <stop offset="85%" stop-color="#0F172A" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.04" />
+    </linearGradient>
+
+    
+    <radialGradient id="logo-halo-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.1" />
+      <stop offset="75%" stop-color="#0F172A" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#squircle-clip-light)">
+    
+    <rect x="51" y="51" width="410" height="220" fill="url(#cavity-bg-light)" />
+
+    <path d="M 51,145 
+             C 76,102 140,94 256,94 
+             C 372,94 436,102 461,145 
+             L 461,210 
+             L 51,210 Z" fill="#D5DBE5" />
+
+    <path d="M 65,185 
+             C 92,150 152,144 256,144 
+             C 360,144 420,150 447,185 
+             L 447,230 
+             L 65,230 Z" fill="#E2E7EF" />
+
+    
+    <path d="M 51,136 
+             C 55,196 122,202 256,202 
+             C 390,202 457,196 461,136 
+             L 461,461 
+             L 51,461 Z" fill="url(#base-light)" />
+
+    <path d="M 51,136 
+             C 55,196 122,202 256,202 
+             C 390,202 457,196 461,136 
+             L 461,461 
+             L 51,461 Z" fill="url(#front-cylindrical-light)" />
+
+    
+    <path d="M 51,136 
+             C 55,196 122,202 256,202 
+             C 390,202 457,196 461,136" fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2.6" stroke-linecap="round" />
+
+    <path d="M 51,139 
+             C 55,199 122,205 256,205 
+             C 390,205 457,199 461,139" fill="none" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="2.2" />
+
+    
+    <g transform="translate(256, 330) scale(1.06)">
+      <circle cx="0" cy="0" r="96" fill="url(#logo-halo-light)" />
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#1E293B" stroke-width="6.5" />
+
+      <g id="bio-lobe-light" fill="#1E293B">
+        <path d="M 0,-74 
+                 C -26,-74 -46,-54 -46,-28 
+                 C -46,-17 -41,-7 -34,0 
+                 C -36,-7 -36,-15 -32,-22 
+                 C -25,-34 -13,-40 0,-40 
+                 C 13,-40 25,-34 32,-22 
+                 C 36,-15 36,-7 34,0 
+                 C 41,-7 46,-17 46,-28 
+                 C 46,-54 26,-74 0,-74 Z" />
+      </g>
+      <use href="#bio-lobe-light" transform="rotate(120)" />
+      <use href="#bio-lobe-light" transform="rotate(240)" />
+
+      <circle cx="0" cy="0" r="8" fill="#F7F8FA" />
+    </g>
+  </g>
+
+  
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim-light)" stroke-width="2.2" />
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="base-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#242426" />
+      <stop offset="50%" stop-color="#1B1B1D" />
+      <stop offset="100%" stop-color="#111112" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4E4E52" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#2E2E31" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#3C3C41" stop-opacity="0.6" />
+    </linearGradient>
+
+    
+    <filter id="pill-inner-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feOffset dx="0" dy="2" />
+      <feGaussianBlur stdDeviation="3" result="offset-blur" />
+      <feComposite operator="out" in="SourceGraphic" in2="offset-blur" result="inverse" />
+      <feFlood flood-color="#000000" flood-opacity="0.45" result="color" />
+      <feComposite operator="in" in="color" in2="inverse" result="shadow" />
+      <feComposite operator="over" in="shadow" in2="SourceGraphic" />
+    </filter>
+
+    
+    <linearGradient id="tile-orange" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF9500" />
+      <stop offset="100%" stop-color="#D66A00" />
+    </linearGradient>
+    <linearGradient id="tile-pink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF4F81" />
+      <stop offset="100%" stop-color="#D61B50" />
+    </linearGradient>
+    <linearGradient id="tile-cyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2CD1C5" />
+      <stop offset="100%" stop-color="#15998E" />
+    </linearGradient>
+    <linearGradient id="tile-purple" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9A4DFF" />
+      <stop offset="100%" stop-color="#6B1BD6" />
+    </linearGradient>
+    <linearGradient id="tile-blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2388FF" />
+      <stop offset="100%" stop-color="#0E5BB8" />
+    </linearGradient>
+    <linearGradient id="tile-gray" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#55585E" />
+      <stop offset="100%" stop-color="#3D3E42" />
+    </linearGradient>
+
+    <filter id="shadow-orange"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#D66A00" flood-opacity="0.32" /></filter>
+    <filter id="shadow-pink"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#D61B50" flood-opacity="0.32" /></filter>
+    <filter id="shadow-cyan"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#15998E" flood-opacity="0.32" /></filter>
+    <filter id="shadow-purple"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#6B1BD6" flood-opacity="0.32" /></filter>
+    <filter id="shadow-blue"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0E5BB8" flood-opacity="0.32" /></filter>
+    <filter id="shadow-gray"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#111112" flood-opacity="0.4" /></filter>
+  </defs>
+
+  
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#base-dark)" />
+
+  
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim)" stroke-width="2.2" />
+
+  
+  <g>
+    <rect x="114" y="128" width="284" height="68" rx="34" ry="34" fill="#1C1C1E" filter="url(#pill-inner-shadow)" />
+    <rect x="114" y="128" width="284" height="68" rx="34" ry="34" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.2" />
+
+    <g stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="5.2" stroke-linecap="round" fill="none">
+      <circle cx="153" cy="160" r="14.5" />
+      <line x1="164" y1="171" x2="175" y2="182" />
+    </g>
+  </g>
+
+  
+  <rect x="127" y="228" width="64" height="64" rx="12" ry="12" fill="url(#tile-orange)" filter="url(#shadow-orange)" />
+  <rect x="224" y="228" width="64" height="64" rx="12" ry="12" fill="url(#tile-pink)" filter="url(#shadow-pink)" />
+  <rect x="321" y="228" width="64" height="64" rx="12" ry="12" fill="url(#tile-cyan)" filter="url(#shadow-cyan)" />
+
+  
+  <rect x="127" y="318" width="64" height="64" rx="12" ry="12" fill="url(#tile-purple)" filter="url(#shadow-purple)" />
+  <rect x="224" y="318" width="64" height="64" rx="12" ry="12" fill="url(#tile-blue)" filter="url(#shadow-blue)" />
+  <rect x="321" y="318" width="64" height="64" rx="12" ry="12" fill="url(#tile-gray)" filter="url(#shadow-gray)" />
+</svg>

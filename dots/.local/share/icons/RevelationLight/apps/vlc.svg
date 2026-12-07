@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="base-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F7F8FA" />
+      <stop offset="100%" stop-color="#ECEEF2" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#D5D8DE" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#C4C8D0" stop-opacity="0.85" />
+    </linearGradient>
+
+    
+    <linearGradient id="vlc-orange" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF9500" />
+      <stop offset="50%" stop-color="#F27200" />
+      <stop offset="100%" stop-color="#CC5200" />
+    </linearGradient>
+
+    <mask id="vlc-cutout-mask">
+      <rect x="0" y="0" width="512" height="512" fill="#FFFFFF" />
+
+      <path d="M 226,164
+               C 246,171 266,171 286,164
+               L 297,200
+               C 271,209 241,209 215,200
+               Z" fill="#000000" />
+
+      <path d="M 203,240
+               C 235,251 277,251 309,240
+               L 321,280
+               C 282,293 230,293 191,280
+               Z" fill="#000000" />
+    </mask>
+
+    
+    <filter id="vlc-shadow-light" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#base-light)" />
+
+  
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim-light)" stroke-width="2.2" />
+
+  
+  <g filter="url(#vlc-shadow-light)">
+    <g mask="url(#vlc-cutout-mask)">
+      <path d="M 164,312
+               L 348,312
+               C 356,312 363,318 365,326
+               L 382,380
+               C 385,390 378,400 367,400
+               L 145,400
+               C 134,400 127,390 130,380
+               L 147,326
+               C 149,318 156,312 164,312 Z" fill="url(#vlc-orange)" />
+
+      <path d="M 239,122
+               C 244,108 268,108 273,122
+               L 332,318
+               C 308,334 204,334 180,318
+               Z" fill="url(#vlc-orange)" />
+    </g>
+  </g>
+</svg>

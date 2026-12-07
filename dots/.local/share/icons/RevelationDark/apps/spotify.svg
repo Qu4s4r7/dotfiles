@@ -27,34 +27,18 @@
   </defs>
 
   
-  <path d="M 256,51 
-           C 386,51 461,51 461,256 
-           C 461,461 386,461 256,461 
-           C 126,461 51,461 51,256 
-           C 51,51 126,51 256,51 Z" fill="url(#base-dark)" />
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#base-dark)" />
 
   
-  <path d="M 256,52 
-           C 385,52 460,52 460,256 
-           C 460,460 385,460 256,460 
-           C 127,460 52,460 52,256 
-           C 52,52 127,52 256,52 Z" fill="none" stroke="url(#squircle-rim)" stroke-width="2.2" />
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim)" stroke-width="2.2" />
 
   
   <g filter="url(#logo-shadow)">
-    
     <circle cx="256" cy="256" r="144" fill="url(#spotify-green)" />
 
-    
     <g transform="translate(256, 256) rotate(8)" fill="none" stroke="#141415" stroke-linecap="round">
-      
-      
       <path d="M -86,-42 A 195,195 0 0,1 86,-42" stroke-width="23" />
-      
-      
       <path d="M -73,4 A 165,165 0 0,1 73,4" stroke-width="20" />
-      
-      
       <path d="M -60,47 A 138,138 0 0,1 60,47" stroke-width="17.5" />
     </g>
   </g>

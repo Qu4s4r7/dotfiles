@@ -14,16 +14,10 @@
       <stop offset="100%" stop-color="#3C3C41" stop-opacity="0.6" />
     </linearGradient>
 
-    
-    <clipPath id="squircle-clip">
-      <path d="M 256,51 
-               C 386,51 461,51 461,256 
-               C 461,461 386,461 256,461 
-               C 126,461 51,461 51,256 
-               C 51,51 126,51 256,51 Z" />
+    <clipPath id="squircle-clip-dark">
+      <rect x="51" y="51" width="410" height="410" rx="93" ry="93" />
     </clipPath>
 
-    
     <clipPath id="krita-disk-clip">
       <circle cx="256" cy="258" r="154" />
     </clipPath>
@@ -47,7 +41,6 @@
       <stop offset="100%" stop-color="#48A8F5" stop-opacity="0" />
     </radialGradient>
 
-    
     <linearGradient id="krita-swash" x1="15%" y1="30%" x2="88%" y2="85%">
       <stop offset="0%" stop-color="#80D4FF" stop-opacity="0.65" />
       <stop offset="45%" stop-color="#58A6E8" stop-opacity="0.92" />
@@ -62,14 +55,12 @@
       <stop offset="100%" stop-color="#2B2C30" />
     </linearGradient>
 
-    
     <linearGradient id="brush-ferrule-silver" x1="20%" y1="100%" x2="80%" y2="0%">
       <stop offset="0%" stop-color="#9A9CA3" />
       <stop offset="50%" stop-color="#D8DAE0" />
       <stop offset="100%" stop-color="#B0B2B8" />
     </linearGradient>
 
-    
     <linearGradient id="brush-bristles-dark" x1="15%" y1="15%" x2="85%" y2="95%">
       <stop offset="0%" stop-color="#3A3C42" />
       <stop offset="42%" stop-color="#1E1F23" />
@@ -77,44 +68,33 @@
       <stop offset="100%" stop-color="#1C4E80" />
     </linearGradient>
 
-    
     <filter id="krita-shadow" x="-15%" y="-15%" width="130%" height="130%">
       <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.55" />
     </filter>
 
-    
     <filter id="brush-shadow" x="-20%" y="-20%" width="140%" height="140%">
       <feDropShadow dx="2" dy="5" stdDeviation="4" flood-color="#0D0D10" flood-opacity="0.45" />
     </filter>
   </defs>
 
   
-  <path d="M 256,51 
-           C 386,51 461,51 461,256 
-           C 461,461 386,461 256,461 
-           C 126,461 51,461 51,256 
-           C 51,51 126,51 256,51 Z" fill="url(#base-dark)" />
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#base-dark)" />
 
-  
-  <g clip-path="url(#squircle-clip)">
+  <g clip-path="url(#squircle-clip-dark)">
     <g filter="url(#krita-shadow)">
-      
       <g clip-path="url(#krita-disk-clip)">
         <circle cx="256" cy="258" r="154" fill="#D5B8FF" />
         <circle cx="256" cy="258" r="154" fill="url(#krita-cyan)" />
         <circle cx="256" cy="258" r="154" fill="url(#krita-yellow)" />
         <circle cx="256" cy="258" r="154" fill="url(#krita-magenta)" />
 
-        
         <path d="M 134,274
                  C 162,306 218,314 276,298
                  L 304,344
                  C 246,378 158,354 134,274 Z" fill="url(#krita-swash)" />
       </g>
 
-      
       <g filter="url(#brush-shadow)">
-        
         <path d="M 86,120
                  C 81,115 82,107 87,102
                  C 92,97 100,98 105,103
@@ -124,13 +104,11 @@
                  C 219,263 209,261 200,252
                  C 159,210 116,160 86,120 Z" fill="url(#brush-handle-dark)" />
 
-        
         <path d="M 244,234
                  L 277,265
                  L 260,283
                  L 227,252 Z" fill="url(#brush-ferrule-silver)" />
 
-        
         <path d="M 277,265
                  C 295,260 314,272 317,293
                  C 320,315 309,338 317,358
@@ -141,9 +119,5 @@
   </g>
 
   
-  <path d="M 256,52 
-           C 385,52 460,52 460,256 
-           C 460,460 385,460 256,460 
-           C 127,460 52,460 52,256 
-           C 52,52 127,52 256,52 Z" fill="none" stroke="url(#squircle-rim)" stroke-width="2.2" />
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim)" stroke-width="2.2" />
 </svg>

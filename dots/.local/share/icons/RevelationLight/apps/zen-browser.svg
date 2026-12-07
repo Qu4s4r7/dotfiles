@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="base-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F7F8FA" />
+      <stop offset="100%" stop-color="#ECEEF2" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#D5D8DE" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#C4C8D0" stop-opacity="0.85" />
+    </linearGradient>
+
+    
+    <linearGradient id="ring-gradient-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2E323B" />
+      <stop offset="50%" stop-color="#1E2128" />
+      <stop offset="100%" stop-color="#111318" />
+    </linearGradient>
+
+    
+    <filter id="rings-shadow-light" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#base-light)" />
+
+  
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim-light)" stroke-width="2.4" />
+
+  
+  <g fill="none" stroke="url(#ring-gradient-light)" filter="url(#rings-shadow-light)">
+    <circle cx="256" cy="256" r="144" stroke-width="26" />
+    <circle cx="256" cy="256" r="97" stroke-width="21" />
+    <circle cx="256" cy="256" r="54" stroke-width="16" />
+  </g>
+</svg>

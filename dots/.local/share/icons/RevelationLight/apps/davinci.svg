@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="base-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F7F8FA" />
+      <stop offset="100%" stop-color="#ECEEF2" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#D5D8DE" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#C4C8D0" stop-opacity="0.85" />
+    </linearGradient>
+
+    
+    <linearGradient id="davinci-blue" gradientUnits="userSpaceOnUse" x1="0" y1="-142" x2="0" y2="-12">
+      <stop offset="0%" stop-color="#1E96E8" />
+      <stop offset="52%" stop-color="#45B6FF" />
+      <stop offset="85%" stop-color="#9BE0FF" />
+      <stop offset="100%" stop-color="#DFF5FF" />
+    </linearGradient>
+
+    <linearGradient id="davinci-yellow" gradientUnits="userSpaceOnUse" x1="0" y1="-142" x2="0" y2="-12">
+      <stop offset="0%" stop-color="#C6D418" />
+      <stop offset="52%" stop-color="#E2EC3E" />
+      <stop offset="85%" stop-color="#F4F896" />
+      <stop offset="100%" stop-color="#FDFFE0" />
+    </linearGradient>
+
+    <linearGradient id="davinci-coral" gradientUnits="userSpaceOnUse" x1="0" y1="-142" x2="0" y2="-12">
+      <stop offset="0%" stop-color="#D93B30" />
+      <stop offset="52%" stop-color="#F0685A" />
+      <stop offset="85%" stop-color="#FAB8AE" />
+      <stop offset="100%" stop-color="#FFEAE6" />
+    </linearGradient>
+
+    <linearGradient id="drop-gloss" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <filter id="davinci-shadow-light" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#base-light)" />
+
+  
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim-light)" stroke-width="2.2" />
+
+  
+  <g filter="url(#davinci-shadow-light)" transform="translate(256, 264)">
+    <g transform="rotate(0)">
+      <path d="M 0,-12
+               C -8,-12 -52,-54 -52,-94
+               A 52,52 0 1,1 52,-94
+               C 52,-54 8,-12 0,-12 Z" fill="url(#davinci-blue)" />
+      <path d="M -36,-96 A 38,38 0 0,1 26,-122 A 42,42 0 0,0 -36,-96 Z" fill="url(#drop-gloss)" />
+    </g>
+
+    <g transform="rotate(120)">
+      <path d="M 0,-12
+               C -8,-12 -52,-54 -52,-94
+               A 52,52 0 1,1 52,-94
+               C 52,-54 8,-12 0,-12 Z" fill="url(#davinci-coral)" />
+      <path d="M -36,-96 A 38,38 0 0,1 26,-122 A 42,42 0 0,0 -36,-96 Z" fill="url(#drop-gloss)" />
+    </g>
+
+    <g transform="rotate(240)">
+      <path d="M 0,-12
+               C -8,-12 -52,-54 -52,-94
+               A 52,52 0 1,1 52,-94
+               C 52,-54 8,-12 0,-12 Z" fill="url(#davinci-yellow)" />
+      <path d="M -36,-96 A 38,38 0 0,1 26,-122 A 42,42 0 0,0 -36,-96 Z" fill="url(#drop-gloss)" />
+    </g>
+  </g>
+</svg>

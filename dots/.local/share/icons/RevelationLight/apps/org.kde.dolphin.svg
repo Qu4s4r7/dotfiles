@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="finder-light-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22B8FF" />
+      <stop offset="48%" stop-color="#0A99F5" />
+      <stop offset="100%" stop-color="#0076DC" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8CE0FF" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#1EA8FF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#005BB5" stop-opacity="0.65" />
+    </linearGradient>
+
+    
+    <linearGradient id="finder-white-face" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#F7F9FC" />
+      <stop offset="100%" stop-color="#EAF0F8" />
+    </linearGradient>
+
+    
+    <filter id="face-shadow-light" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="-2" dy="4" stdDeviation="6" flood-color="#003A75" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#finder-light-bg)" />
+
+  
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim-light)" stroke-width="2.4" />
+
+  
+  <path d="M 284,80 
+           L 368,80 
+           A 64,64 0 0 1 432,144 
+           L 432,368 
+           A 64,64 0 0 1 368,432 
+           L 256,432 
+           L 256,282 
+           L 222,282 
+           C 211,282 206,274 210,263 
+           L 256,102 
+           C 261,86 270,80 284,80 Z" fill="url(#finder-white-face)" filter="url(#face-shadow-light)" />
+
+  
+  <rect x="150" y="168" width="16" height="44" rx="8" ry="8" fill="#141619" />
+
+  
+  <rect x="330" y="168" width="16" height="44" rx="8" ry="8" fill="#141619" />
+
+  
+  <path d="M 134,322 Q 256,414 378,322" fill="none" stroke="#141619" stroke-width="15" stroke-linecap="round" />
+</svg>

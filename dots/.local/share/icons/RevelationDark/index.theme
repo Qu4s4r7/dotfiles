@@ -1,6 +1,6 @@
 [Icon Theme]
-Name=Revelation
-Comment=Revelation Icon Theme for rshell
+Name=RevelationDark
+Comment=RevelationDark Icon Theme for rshell
 Inherits=Papirus,hicolor
 
 Directories=apps,places

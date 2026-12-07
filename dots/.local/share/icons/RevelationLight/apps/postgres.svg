@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="base-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F7F8FA" />
+      <stop offset="100%" stop-color="#ECEEF2" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#D5D8DE" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#C4C8D0" stop-opacity="0.85" />
+    </linearGradient>
+
+    
+    <linearGradient id="pg-blue-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A8BC7" />
+      <stop offset="50%" stop-color="#336794" />
+      <stop offset="100%" stop-color="#1F4261" />
+    </linearGradient>
+
+    
+    <filter id="pg-shadow-light" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#base-light)" />
+
+  
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim-light)" stroke-width="2.2" />
+
+  
+  <g filter="url(#pg-shadow-light)" fill="none" stroke="url(#pg-blue-light)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 224,132
+             C 162,108 112,116 112,178
+             C 112,248 146,320 172,320
+             C 188,320 202,300 214,284" />
+
+    <path d="M 290,124
+             C 348,108 398,124 398,180
+             C 398,238 370,282 342,290" />
+
+    <path d="M 224,132
+             C 244,116 276,116 296,126
+             C 332,144 352,174 352,216
+             C 352,248 346,272 341,292
+             L 333,352
+             C 329,382 314,396 288,396
+             C 264,396 252,382 250,354
+             L 246,304
+             C 214,302 194,282 194,248
+             C 194,230 197,214 196,196
+             C 195,168 205,146 224,132 Z" />
+
+    <path d="M 197,198
+             C 216,186 242,186 248,206
+             C 254,228 250,266 246,304" />
+
+    <path d="M 351,194
+             C 330,185 312,188 310,208
+             C 308,232 320,260 341,288" />
+
+    <path d="M 246,306
+             C 234,324 205,331 193,320
+             C 187,314 198,306 218,300" />
+
+    <path d="M 341,292
+             C 362,299 387,296 395,287
+             C 401,280 384,277 364,282" />
+
+    <ellipse cx="227" cy="205" rx="5.5" ry="4" fill="url(#pg-blue-light)" stroke="none" />
+    <ellipse cx="328" cy="203" rx="5.5" ry="4" fill="url(#pg-blue-light)" stroke="none" />
+  </g>
+</svg>

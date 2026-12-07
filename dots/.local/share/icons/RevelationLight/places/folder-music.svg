@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    
+    <linearGradient id="backTabNeutral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#848484" />
+      <stop offset="65%" stop-color="#6c6c6c" />
+      <stop offset="100%" stop-color="#585858" />
+    </linearGradient>
+
+    
+    <linearGradient id="frontBodyNeutral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ababab" />
+      <stop offset="50%" stop-color="#989898" />
+      <stop offset="100%" stop-color="#848484" />
+    </linearGradient>
+
+    
+    <linearGradient id="sideShading" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.14" />
+      <stop offset="6%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="94%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.14" />
+    </linearGradient>
+
+    
+    <linearGradient id="topRimNeutral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <filter id="dropShadowNeutral" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="-1.5" stdDeviation="2.5" flood-color="#1a1a1a" flood-opacity="0.35" />
+    </filter>
+
+    
+    <clipPath id="bodyClipNeutral">
+      <rect x="12" y="68" width="232" height="162" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  
+  <path d="M 12 46 
+           C 12 36, 20 28, 30 28 
+           L 86 28 
+           C 95 28, 100 32, 106 39 
+           C 111 45, 117 48, 126 48 
+           L 226 48 
+           C 236 48, 244 56, 244 66 
+           L 244 210 
+           C 244 220, 236 228, 226 228 
+           L 30 228 
+           C 20 228, 12 220, 12 210 Z" fill="url(#backTabNeutral)" />
+
+  
+  <g filter="url(#dropShadowNeutral)">
+    <g clip-path="url(#bodyClipNeutral)">
+      <rect x="12" y="68" width="232" height="162" fill="url(#frontBodyNeutral)" />
+      <rect x="12" y="68" width="232" height="162" fill="url(#sideShading)" />
+
+      
+      <path d="M 104 118
+               L 154 104
+               C 157.5 103, 160 105.2, 160 108.8
+               V 156
+               C 160 164.5, 152.5 171.5, 142.5 171.5
+               C 134 171.5, 128 166.8, 128 160.5
+               C 128 154.2, 134.5 149.5, 143.5 149.5
+               C 147.8 149.5, 151.5 150.6, 153.5 152.2
+               V 121.5
+               L 110.5 133.5
+               V 168
+               C 110.5 176.5, 103 183.5, 93 183.5
+               C 84.5 183.5, 78.5 178.8, 78.5 172.5
+               C 78.5 166.2, 85 161.5, 94 161.5
+               C 98.3 161.5, 102 162.6, 104 164.2
+               Z" fill="#575757" />
+
+      
+      <rect x="12" y="201" width="232" height="4" fill="#ffffff" fill-opacity="0.16" />
+      <rect x="12" y="210" width="232" height="3.5" fill="#ffffff" fill-opacity="0.12" />
+      <rect x="12" y="226" width="232" height="4" fill="#1e1e1e" fill-opacity="0.28" />
+    </g>
+
+    
+    <rect x="12.5" y="68.5" width="231" height="161" rx="17.5" ry="17.5" fill="none" stroke="url(#topRimNeutral)" stroke-width="1.5" />
+  </g>
+</svg>

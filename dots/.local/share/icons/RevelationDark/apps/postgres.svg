@@ -28,34 +28,22 @@
   </defs>
 
   
-  <path d="M 256,51 
-           C 386,51 461,51 461,256 
-           C 461,461 386,461 256,461 
-           C 126,461 51,461 51,256 
-           C 51,51 126,51 256,51 Z" fill="url(#base-dark)" />
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#base-dark)" />
 
   
-  <path d="M 256,52 
-           C 385,52 460,52 460,256 
-           C 460,460 385,460 256,460 
-           C 127,460 52,460 52,256 
-           C 52,52 127,52 256,52 Z" fill="none" stroke="url(#squircle-rim)" stroke-width="2.2" />
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim)" stroke-width="2.2" />
 
   
   <g filter="url(#pg-shadow)" fill="none" stroke="url(#pg-blue)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
-
-    
     <path d="M 224,132
              C 162,108 112,116 112,178
              C 112,248 146,320 172,320
              C 188,320 202,300 214,284" />
 
-    
     <path d="M 290,124
              C 348,108 398,124 398,180
              C 398,238 370,282 342,290" />
 
-    
     <path d="M 224,132
              C 244,116 276,116 296,126
              C 332,144 352,174 352,216
@@ -68,27 +56,22 @@
              C 194,230 197,214 196,196
              C 195,168 205,146 224,132 Z" />
 
-    
     <path d="M 197,198
              C 216,186 242,186 248,206
              C 254,228 250,266 246,304" />
 
-    
     <path d="M 351,194
              C 330,185 312,188 310,208
              C 308,232 320,260 341,288" />
 
-    
     <path d="M 246,306
              C 234,324 205,331 193,320
              C 187,314 198,306 218,300" />
 
-    
     <path d="M 341,292
              C 362,299 387,296 395,287
              C 401,280 384,277 364,282" />
 
-    
     <ellipse cx="227" cy="205" rx="5.5" ry="4" fill="url(#pg-blue)" stroke="none" />
     <ellipse cx="328" cy="203" rx="5.5" ry="4" fill="url(#pg-blue)" stroke="none" />
   </g>

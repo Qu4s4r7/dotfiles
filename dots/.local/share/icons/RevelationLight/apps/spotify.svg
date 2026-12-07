@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="base-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F7F8FA" />
+      <stop offset="100%" stop-color="#ECEEF2" />
+    </linearGradient>
+
+    
+    <linearGradient id="squircle-rim-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#D5D8DE" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#C4C8D0" stop-opacity="0.85" />
+    </linearGradient>
+
+    
+    <linearGradient id="spotify-green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#23DF67" />
+      <stop offset="100%" stop-color="#18A84C" />
+    </linearGradient>
+
+    
+    <filter id="logo-shadow-light" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  
+  <rect x="51" y="51" width="410" height="410" rx="93" ry="93" fill="url(#base-light)" />
+
+  
+  <rect x="52.2" y="52.2" width="407.6" height="407.6" rx="91.8" ry="91.8" fill="none" stroke="url(#squircle-rim-light)" stroke-width="2.2" />
+
+  
+  <g filter="url(#logo-shadow-light)">
+    <circle cx="256" cy="256" r="144" fill="url(#spotify-green)" />
+
+    <g transform="translate(256, 256) rotate(8)" fill="none" stroke="#141415" stroke-linecap="round">
+      <path d="M -86,-42 A 195,195 0 0,1 86,-42" stroke-width="23" />
+      <path d="M -73,4 A 165,165 0 0,1 73,4" stroke-width="20" />
+      <path d="M -60,47 A 138,138 0 0,1 60,47" stroke-width="17.5" />
+    </g>
+  </g>
+</svg>
