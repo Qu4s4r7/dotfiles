@@ -5,9 +5,9 @@
 
 <div align="center">
 
-![](https://img.shields.io/github/last-commit/qu4s4r/dotfiles?&style=for-the-badge&color=7fd4ec&logo=git&logoColor=D9E0EE&labelColor=121214)
-![](https://img.shields.io/github/stars/qu4s4r/dotfiles?style=for-the-badge&logo=andela&color=86dbd7&logoColor=D9E0EE&labelColor=121214)
-![](https://img.shields.io/github/repo-size/qu4s4r/dotfiles?color=86dbce&label=SIZE&logo=protondrive&style=for-the-badge&logoColor=D9E0EE&labelColor=121214)
+![](https://img.shields.io/github/last-commit/Qu4s4r7/dotfiles?&style=for-the-badge&color=7fd4ec&logo=git&logoColor=D9E0EE&labelColor=121214)
+![](https://img.shields.io/github/stars/Qu4s4r7/dotfiles?style=for-the-badge&logo=andela&color=86dbd7&logoColor=D9E0EE&labelColor=121214)
+![](https://img.shields.io/github/repo-size/Qu4s4r7/dotfiles?color=86dbce&label=SIZE&logo=protondrive&style=for-the-badge&logoColor=D9E0EE&labelColor=121214)
 
 </div>
 
