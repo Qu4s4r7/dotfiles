@@ -11,7 +11,7 @@
 
 </div>
 
-<img src="assets/preview.png" alt="Escritorio y barra" width="800" />
+<img src="assets/preview.png" alt="Escritorio y barra" width="100%" />
 <div align="center">
     <h2>• overview •</h2>
     <h3></h3>
