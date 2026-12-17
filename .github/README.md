@@ -1,5 +1,5 @@
 <div align="center">
-    <h1>【 qu4s4r's Hyprland dotfiles 】</h1>
+    <h1>【 Revelation Hyprland dotfiles 】</h1>
     <h3></h3>
 </div>
 
