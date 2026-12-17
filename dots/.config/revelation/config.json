@@ -1,0 +1,122 @@
+{
+  "appearance": {
+    "icons": "RevelationLight"
+  },
+  "background": {
+    "wallpaper": "~/Downloads/wall-04.png"
+  },
+  "bar": {
+    "gap": 10,
+    "height": 26,
+    "margin": 0,
+    "padding": 10,
+    "radius": 0
+  },
+  "colors": {
+    "accent": "#7aa2f7",
+    "background": "transparent",
+    "backgroundDock": "#5f5f5f20",
+    "backgroundMenu": "#282826b4",
+    "outline": "#7f7f7f",
+    "text": "#ffffff"
+  },
+  "dock": {
+    "exclusive": true,
+    "gap": 2,
+    "height": 70,
+    "padding": {
+      "top": 6,
+      "bottom": 6,
+      "left": 8,
+      "right": 8
+    },
+    "borderWidth": 2,
+    "borderColor": "#ffffff08",
+    "borderCenterColor": "#ffffff30",
+    "magnification": {
+      "enabled": true,
+      "scale": 1.6,
+      "speed": 40.0,
+      "spread": 2
+    },
+    "margin": 2,
+    "pinnedApps": [
+      "org.kde.dolphin.desktop",
+      "zen.desktop",
+      "code-oss.desktop",
+      "foot.desktop",
+      "obsidian.desktop",
+      "blender.desktop",
+      "org.godotengine.Godot.desktop"
+    ]
+  },
+  "datetime": {
+    "mode": "both",
+    "format": "%I:%M %p",
+    "hourFormat": "%I",
+    "minutesFormat": "%M",
+    "meridiemFormat": "%p",
+    "dateFormat": "%a %b %d",
+    "shortDateFormat": "%d/%m",
+    "calendarTitleFormat": "%B %Y",
+    "customFormat": "%I:%M %p · %d/%m/%Y",
+    "locale": "es_CO.UTF-8",
+    "uptimeIntervalSecs": 3,
+    "weather": {
+      "enabled": true,
+      "latitude": 4.4447,
+      "longitude": -75.2424,
+      "city": "Ibagué",
+      "unit": "celsius",
+      "updateIntervalMinutes": 15
+    }
+  },
+  "font": {
+    "family": {
+      "iconMaterial": "Material Symbols Rounded",
+      "iconNerd": "JetBrains Mono NF",
+      "main": "Inter",
+      "title": "Gabarito"
+    },
+    "pixelSize": {
+      "huge": 22,
+      "hugeass": 23,
+      "large": 17,
+      "larger": 19,
+      "normal": 14,
+      "small": 13,
+      "smaller": 12,
+      "smallest": 10
+    },
+    "weight": {
+      "black": 900,
+      "bold": 700,
+      "demiBold": 600,
+      "extraBold": 800,
+      "extraLight": 200,
+      "light": 300,
+      "medium": 500,
+      "normal": 400,
+      "thin": 100
+    }
+  },
+  "font2": {
+    "size": 14
+  },
+  "icon": {
+    "size": 18
+  },
+  "menu": {
+    "padding": 4
+  },
+  "rounding": {
+    "full": 9999,
+    "large": 20,
+    "normal": 15,
+    "small": 12,
+    "unsharpen": 4,
+    "unsharpenmore": 6,
+    "verylarge": 25,
+    "verysmall": 10
+  }
+}
