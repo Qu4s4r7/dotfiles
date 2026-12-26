@@ -16,6 +16,7 @@ local controlCenter = require("modules.controlCenter")
 local dock = require("modules.dock")
 local dockContext = require("modules.dock.context")
 local launcher = require("modules.launcher")
+local lock = require("modules.lock")
 local notificationPopup = require("modules.notificationPopup")
 local settings = require("modules.settings")
 local about = require("modules.settings.about")
@@ -24,6 +25,7 @@ local about = require("modules.settings.about")
 background.name = "background"
 bar.name = "bar"
 menu.name = menu.name or "info-menu"
+lock.name = lock.name or "lock"
 settings.name = "settings"
 about.name = "about"
 
@@ -40,6 +42,7 @@ return {
     dock,
     dockContext,
     launcher,
+    lock,
     settings,
     about,
 }

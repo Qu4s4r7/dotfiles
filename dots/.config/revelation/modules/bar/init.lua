@@ -46,7 +46,7 @@ return {
                 gap = config.bar.gap,
 
                 BarButton.icon {
-                    icon = "arch-symbolic",
+                    icon = "revelation-symbolic",
                     menu = "info-menu",
                 },
 

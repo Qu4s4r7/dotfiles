@@ -79,7 +79,9 @@
       "iconMaterial": "Material Symbols Rounded",
       "iconNerd": "JetBrains Mono NF",
       "main": "Inter",
-      "title": "Gabarito"
+      "title": "Gabarito",
+      "numbers": "Nunito",
+      "expressive": "Space Grotesk"
     },
     "pixelSize": {
       "huge": 22,

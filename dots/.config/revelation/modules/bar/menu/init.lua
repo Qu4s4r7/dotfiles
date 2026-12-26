@@ -43,7 +43,7 @@ return {
             border_center_color = menu_cfg.borderCenterColor or menu_cfg.border_center_color or dock.borderCenterColor or dock.border_center_color or colors.outline or "#7fd4ec38",
             gap = 4,
 
-            menu_item("arch-symbolic", "About This PC", {
+            menu_item("revelation-symbolic", "About This PC", {
                 on_click = function() Window.open("about") end,
             }),
 
@@ -62,7 +62,16 @@ return {
 
             MenuWidget.divider(PAD),
 
-            menu_item("lock-symbolic", "Lock Screen", "hyprlock"),
+            menu_item("lock-symbolic", "Lock Screen", {
+                on_click = function()
+                    Menu.close()
+                    if Lock and Lock.lock then
+                        Lock.lock()
+                    else
+                        Window.open("lock")
+                    end
+                end,
+            }),
             menu_item("logout-symbolic", "Log Out Christian", "hyprctl dispatch exit"),
         }
     end,
