@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5AC8FA" />
+      <stop offset="100%" stop-color="#007AFF" />
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="64" cy="64" r="64" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#circleClip)">
+    <rect width="128" height="128" fill="url(#bgGrad)" />
+    <circle cx="64" cy="48" r="21" fill="#FFFFFF" fill-opacity="0.92" />
+    <path d="M26 114C26 92.5 43 78 64 78C85 78 102 92.5 102 114V128H26V114Z" fill="#FFFFFF" fill-opacity="0.92" />
+  </g>
+</svg>
