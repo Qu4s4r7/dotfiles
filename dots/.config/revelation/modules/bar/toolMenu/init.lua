@@ -1,75 +1,20 @@
 -- modules/bar/toolMenu/init.lua
-
 local colors = config.colors or {}
 local menu_cfg = config.menu or {}
 local rounding = config.rounding or {}
 local dock = config.dock or {}
-local font_cfg = config.font or {}
-local font_sizes = font_cfg.pixelSize or {}
-local font_family = font_cfg.family and font_cfg.family.main or nil
 
-local ICON_DIR = "assets/icons/"
 local MENU_W = 300
-local ROW_W = MENU_W - ((menu_cfg.padding or 8) * 2)
+local PAD = menu_cfg.padding or 8
+local ROW_W = MENU_W - (PAD * 2)
 
-local function icon_path(name)
-    if not name or name == "" then
-        return nil
-    end
-    if name:find("^/") or name:find("%.svg$") then
-        return name
-    end
-    return ICON_DIR .. name .. ".svg"
-end
-
-local function item(icon, text, command)
-    local resolved_icon = icon_path(icon)
-    local children = {}
-
-    if resolved_icon then
-        table.insert(children, Svg {
-            path = resolved_icon,
-            width = 16,
-            height = 16,
-            color = colors.text or "#ffffff",
-        })
-    end
-
-    table.insert(children, Text {
+local function tool_item(icon, text, command)
+    return MenuWidget.item {
+        icon = icon,
         text = text,
-        size = font_sizes.normal or 14,
-        font = font_family,
-        color = colors.text or "#ffffff",
-    })
-
-    return Button {
-        command = command,
-
+        action = command,
         width = ROW_W,
-        height = 30,
-        padding = 8,
-        radius = rounding.small or 8,
-
-        color = "transparent",
-        hover_color = colors.accent or "#7fd4ec",
-        pressed_color = colors.accent or "#7fd4ec",
-
-        Row {
-            width = "fill",
-            height = "fill",
-            align = "center",
-            gap = 8,
-            table.unpack(children),
-        },
-    }
-end
-
-local function divider()
-    return Rectangle {
-        width = "fill",
-        height = 1,
-        color = "#ffffff22",
-        margin = menu_cfg.padding,
+        padding = PAD,
     }
 end
 
@@ -99,7 +44,7 @@ return {
     render = function()
         return Column {
             width = MENU_W,
-            padding = menu_cfg.padding or 8,
+            padding = PAD,
             radius = rounding.small or 12,
             background = colors.backgroundMenu or colors.background or "#121214",
             border_width = menu_cfg.borderWidth or menu_cfg.border_width or dock.borderWidth or dock.border_width or 1,
@@ -107,25 +52,25 @@ return {
             border_center_color = menu_cfg.borderCenterColor or menu_cfg.border_center_color or dock.borderCenterColor or dock.border_center_color or colors.outline or "#7fd4ec38",
             gap = 4,
 
-            item("picker-symbolic", "Color Picker", "hyprpicker -a"),
+            tool_item("picker-symbolic", "Color Picker", "hyprpicker -a"),
 
-            divider(),
+            MenuWidget.divider(PAD),
 
-            item("camera-fullscreen-symbolic", "Capture Entire Screen", "sh -c 'mkdir -p ~/Pictures/Screenshots && grim ~/Pictures/Screenshots/shot-$(date +%F_%H-%M-%S).png'"),
-            item("camera-window-symbolic", "Capture Selected Window", "kitty"),
-            item("camera-region-symbolic", "Capture Selected Portion", "sh -c 'mkdir -p ~/Pictures/Screenshots && grim -g \"$(slurp)\" ~/Pictures/Screenshots/shot-$(date +%F_%H-%M-%S).png'"),
-            item("record-screen-symbolic", "Record Entire Screen", "kitty"),
-            item("record-window-symbolic", "Record Selected Window", "kitty"),
-            item("record-region-symbolic", "Record Selected Portion", "kitty"),
+            tool_item("camera-fullscreen-symbolic", "Capture Entire Screen", "sh -c 'mkdir -p ~/Pictures/Screenshots && grim ~/Pictures/Screenshots/shot-$(date +%F_%H-%M-%S).png'"),
+            tool_item("camera-window-symbolic", "Capture Selected Window", "kitty"),
+            tool_item("camera-region-symbolic", "Capture Selected Portion", "sh -c 'mkdir -p ~/Pictures/Screenshots && grim -g \"$(slurp)\" ~/Pictures/Screenshots/shot-$(date +%F_%H-%M-%S).png'"),
+            tool_item("record-screen-symbolic", "Record Entire Screen", "kitty"),
+            tool_item("record-window-symbolic", "Record Selected Window", "kitty"),
+            tool_item("record-region-symbolic", "Record Selected Portion", "kitty"),
 
-            divider(),
+            MenuWidget.divider(PAD),
 
-            item("reload-symbolic", "Reload Revelation / Compositor", "sh -c 'hyprctl reload'"),
+            tool_item("reload-symbolic", "Reload Revelation / Compositor", "sh -c 'hyprctl reload'"),
 
-            divider(),
+            MenuWidget.divider(PAD),
 
-            item("monitor-symbolic", "System Monitor", "foot --app-id=foot-btop btop"),
-            item("clipboard-symbolic", "Clipboard History", "kitty"),
+            tool_item("monitor-symbolic", "System Monitor", "foot --app-id=foot-btop btop"),
+            tool_item("clipboard-symbolic", "Clipboard History", "kitty"),
         }
     end,
 }

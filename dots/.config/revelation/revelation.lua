@@ -2,6 +2,9 @@
 -- Archivo principal de configuración.
 -- Registra todas las ventanas y módulos de revelation.
 
+-- 1. Widgets y servicios base antes de los módulos
+require("widgets")
+
 local background = require("modules.background")
 local bar = require("modules.bar")
 local menu = require("modules.bar.menu")
@@ -14,11 +17,15 @@ local dock = require("modules.dock")
 local dockContext = require("modules.dock.context")
 local launcher = require("modules.launcher")
 local notificationPopup = require("modules.notificationPopup")
+local settings = require("modules.settings")
+local about = require("modules.settings.about")
 
 -- Identificadores de los módulos.
 background.name = "background"
 bar.name = "bar"
 menu.name = menu.name or "info-menu"
+settings.name = "settings"
+about.name = "about"
 
 return {
     background,
@@ -33,4 +40,6 @@ return {
     dock,
     dockContext,
     launcher,
+    settings,
+    about,
 }

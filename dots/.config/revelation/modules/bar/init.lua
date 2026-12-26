@@ -1,5 +1,5 @@
 -- modules/bar/init.lua
-
+local Widgets = require("widgets")
 local Workspaces = require("modules.bar.workspaces")
 local App = require("modules.bar.app")
 local BatteryWidget = require("modules.bar.battery")
@@ -18,7 +18,8 @@ return {
         interactive = true,
     },
 
-    render = function()
+    render = function(output)
+        local out = output or Output
         local datetime_label = os.date("%a %b %d %I:%M %p")
         return Row {
             width = "fill",
@@ -44,20 +45,9 @@ return {
                 justify = "start",
                 gap = config.bar.gap,
 
-                Button {
-                    width = 40,
-                    height = "fill",
+                BarButton.icon {
                     icon = "arch-symbolic",
-                    icon_size = config.icon.size,
-
-                    on_click = function()
-                        Menu.toggle("info-menu")
-                    end,
-
-                    color = "transparent",
-                    hover_color = config.colors.accent,
-                    pressed_color = config.colors.accent,
-                    radius = config.rounding.small,
+                    menu = "info-menu",
                 },
 
                 App(),
@@ -70,7 +60,7 @@ return {
                 align = "center",
                 justify = "center",
 
-                Workspaces(),
+                Workspaces(out),
             },
 
             -- DERECHA
@@ -81,97 +71,31 @@ return {
                 justify = "end",
                 gap = config.bar.gap,
 
-                Button {
-                    width = 40,
-                    height = "fill",
+                BarButton.icon {
                     icon = "chevrons-down-symbolic",
-                    icon_size = config.icon.size,
-                    
-                    on_click = function()
-                        Menu.toggle("toolMenu")
-                    end,
-
-                    color = "transparent",
-                    hover_color = config.colors.accent,
-                    pressed_color = config.colors.accent,
-                    radius = config.rounding.small,
+                    menu = "toolMenu",
                 },
 
-                Button {
-                    width = 40,
-                    height = "fill",
+                BarButton.icon {
                     icon = "bluetooth-symbolic",
-                    icon_size = config.icon.size,
-
-                    on_click = function()
-                        Menu.toggle("bluetoothMenu")
-                    end,
-
-                    color = "transparent",
-                    hover_color = config.colors.accent,
-                    pressed_color = config.colors.accent,
-                    radius = config.rounding.small,
+                    menu = "bluetoothMenu",
                 },
 
-                Button {
-                    width = 40,
-                    height = "fill",
+                BarButton.icon {
                     icon = "wifi-full-symbolic",
-                    icon_size = config.icon.size,
-
-                    on_click = function()
-                        Menu.toggle("networkMenu")
-                    end,
-
-                    color = "transparent",
-                    hover_color = config.colors.accent,
-                    pressed_color = config.colors.accent,
-                    radius = config.rounding.small,
+                    menu = "networkMenu",
                 },
 
                 BatteryWidget(),
 
-                Button {
-                    width = 40,
-                    height = "fill",
+                BarButton.icon {
                     icon = "control-center-symbolic",
-                    icon_size = config.icon.size,
-
-                    on_click = function()
-                        Menu.toggle("control-center")
-                    end,
-
-                    color = "transparent",
-                    hover_color = config.colors.accent,
-                    pressed_color = config.colors.accent,
-                    radius = config.rounding.small,
+                    menu = "control-center",
                 },
 
-                Button {
-                    height = "fill",
-                    padding = 0,
-
-                    on_click = function()
-                        Menu.toggle("notificationMenu")
-                    end,
-
-                    color = "transparent",
-                    hover_color = config.colors.accent,
-                    pressed_color = config.colors.accent,
-                    radius = config.rounding.small,
-
-                    Row {
-                        height = "fill",
-                        align = "center",
-
-                        Text {
-                            text = datetime_label,
-                            font = "Inter",
-                            size = config.font.pixelSize.normal,
-                            color = config.colors.text,
-                            bold = true,
-                        },
-                    },
+                BarButton.text {
+                    text = datetime_label,
+                    menu = "notificationMenu",
                 },
             },
         }

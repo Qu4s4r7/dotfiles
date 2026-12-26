@@ -18,3 +18,10 @@ Context=Places
 Type=Scalable
 MinSize=16
 MaxSize=512
+
+[preferences]
+Size=48
+Context=Preferences
+Type=Scalable
+MinSize=16
+MaxSize=512

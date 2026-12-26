@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d35e" />
+      <stop offset="100%" stop-color="#24b84f" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="11" fill="url(#greenGrad)" />
+  <rect x="11.5" y="17" width="22" height="14" rx="3" fill="#ffffff" />
+  <path d="M 33.5 21 C 34.8 21 35.5 21.8 35.5 24 C 35.5 26.2 34.8 27 33.5 27 Z" fill="#ffffff" />
+</svg>
